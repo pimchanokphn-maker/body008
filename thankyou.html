@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ขอบคุณสำหรับคำสั่งซื้อ | Body Scent</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* thank-you page only */
+    .thanks {
+      min-height: calc(100svh - 77px - 150px);
+      display: flex;
+      align-items: center;
+      text-align: center;
+    }
+    .thanks .container { display: grid; justify-items: center; gap: var(--space-3); }
+    .thanks h1 { font-size: clamp(2rem, 4vw, 3rem); margin: 0; }
+    .thanks .rule--accent { margin: 0; }
+    .thanks p { margin: 0; }
+
+    @media (max-width: 560px) {
+      .thanks { min-height: calc(100svh - 65px - 150px); }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Body Scent</a>
+      <nav class="nav" aria-label="เมนูหลัก">
+        <a href="index.html">หน้าแรก</a>
+        <a href="product.html">สินค้า</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section thanks">
+      <div class="container">
+        <h1>ขอบคุณสำหรับคำสั่งซื้อ</h1>
+        <hr class="rule rule--accent">
+        <p>เราได้รับข้อมูลของคุณแล้ว และจะติดต่อกลับเพื่อยืนยันโดยเร็วที่สุด</p>
+        <a class="btn" href="index.html">กลับหน้าแรก</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; Body Scent</p>
+    </div>
+  </footer>
+
+</body>
+</html>
